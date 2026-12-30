@@ -19,7 +19,7 @@ python3 scripts/tables.py --check           # exit 1 if a README table block is 
 
 ## Downstream consumers
 
-The palette file bytes are consumed by `apollo-theme` and the `apollo-theme.github.io` site, which record the exact source they copied in `SOURCE.json`. Consumers never edit their palette snapshots by hand. After a palette change lands here, run `sync_palette.py` in each downstream repository, regenerate, and publish there; never point a consumer at an unpushed commit of this repository.
+The palette file bytes are consumed by `apollo-theme` and the `apollo-dev-tools.github.io` site, which record the exact source they copied in `SOURCE.json`. Consumers never edit their palette snapshots by hand. After a palette change lands here, run `sync_palette.py` in each downstream repository, regenerate, and publish there; never point a consumer at an unpushed commit of this repository.
 
 ## Changing a palette
 

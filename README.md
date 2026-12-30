@@ -1,6 +1,8 @@
+<img src="https://raw.githubusercontent.com/apollo-dev-tools/apollo-dev-tools.github.io/main/assets/logo.svg" alt="Apollo logo: a black A on a yellow rounded square" width="96" height="96">
+
 # Apollo Palette
 
-Apollo Palette is the source of truth for the two Apollo color schemes, Apollo Dark and Apollo Light. It holds the two palette files, `palette/apollo.json` (Dark, also known by the compatibility name Apollo) and `palette/apollo-light.json` (Light). It also explains how each color was chosen and how to map the palette onto an application that does not have an Apollo theme yet. Every ratio in this document is a WCAG 2.x contrast ratio computed by `scripts/common.py`. The generated tables are refreshed by `scripts/tables.py --write`, and `scripts/check.py` fails if any of them drift. The finished themes live in [apollo-theme/apollo-theme](https://github.com/apollo-theme/apollo-theme), and you can see rendered previews of every app at [apollo-theme.github.io](https://apollo-theme.github.io/).
+Apollo Palette is the source of truth for the two Apollo color schemes, Apollo Dark and Apollo Light. It holds the two palette files, `palette/apollo.json` (Dark, also known by the compatibility name Apollo) and `palette/apollo-light.json` (Light). It also explains how each color was chosen and how to map the palette onto an application that does not have an Apollo theme yet. Every ratio in this document is a WCAG 2.x contrast ratio computed by `scripts/common.py`. The generated tables are refreshed by `scripts/tables.py --write`, and `scripts/check.py` fails if any of them drift. The finished themes live in [apollo-dev-tools/apollo-theme](https://github.com/apollo-dev-tools/apollo-theme), and you can see rendered previews of every app at [apollo-dev-tools.github.io](https://apollo-dev-tools.github.io/).
 
 ## Lineage
 
